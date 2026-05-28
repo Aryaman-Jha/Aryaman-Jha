@@ -24,4 +24,8 @@ PhD researcher in statistical mechanics and stochastic processes.
   <a href="mailto:aryaman0211@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
+
+  <a href="https://scholar.google.com/citations?user=NEWUwoQAAAAJ&hl=en">
+    <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" />
+  </a>
 </p>
